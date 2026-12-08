@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080d1c">
+  <title>Discovering Computers — Chapter Quiz</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="Quiz home"><span class="brand-mark">Q</span><span>STUDY<span class="brand-light">SPACE</span></span></a>
+    <div class="top-actions"><span class="course-label"><span class="live-dot"></span> DISCOVERING COMPUTERS · CH 01–04</span><button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch color theme"><span id="themeIcon">☼</span><span id="themeLabel">Light mode</span></button></div>
+  </header>
+  <main id="top" class="page-shell">
+    <section class="hero">
+      <div class="hero-copy"><div class="eyebrow"><span class="eyebrow-line"></span> YOUR KNOWLEDGE, IN FOCUS</div><h1>Discovering<br><span>Computers.</span></h1><p>Four chapters. Thirty-five questions. See what you know, then learn from every answer.</p><div class="hero-meta"><span>◷ &nbsp;Self-paced</span><span>✦ &nbsp;Instant feedback</span><span>↗ &nbsp;35 points</span></div></div>
+      <div class="hero-art" aria-hidden="true"><div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="orbit orbit-c"></div><div class="core"><div class="core-inner">Q</div></div><span class="orbit-dot dot-a"></span><span class="orbit-dot dot-b"></span><span class="orbit-dot dot-c"></span><span class="orbit-caption cap-a">DATA</span><span class="orbit-caption cap-b">WEB</span><span class="orbit-caption cap-c">SYSTEMS</span></div>
+      <div class="hero-index"><span>01</span><i></i><span>04</span></div>
+    </section>
+    <section class="overview" aria-label="Quiz overview"><div><span class="overview-number">30</span><span class="overview-label">MULTIPLE CHOICE</span></div><i></i><div><span class="overview-number">05</span><span class="overview-label">FILL IN THE BLANK</span></div><i></i><div><span class="overview-number">35</span><span class="overview-label">TOTAL POINTS</span></div><div class="overview-note">Built from your chapter slides</div></section>
+    <div class="student-row"><label for="studentName">Student name <span>(optional)</span></label><input id="studentName" type="text" maxlength="80" placeholder="Enter your name" autocomplete="name"><span class="student-note">Your score appears here and is emailed when you submit.</span></div>
+    <div class="quiz-layout">
+      <section class="quiz-main"><div class="section-heading"><div><span class="eyebrow">TAKE THE QUIZ</span><h2>One question at a time.<br><span>Trust what you know.</span></h2></div><div class="answered-count"><b id="answeredCount">0</b><span>of 35 answered</span></div></div>
+        <div class="progress-track"><div id="progressFill"></div></div>
+        <div id="quizContainer"></div>
+        <div class="submit-row"><p>Take your time. Your results and answer review appear after you submit.</p><button id="submitQuiz" class="submit-button" type="button"><span>Submit quiz</span><span class="button-arrow">↗</span></button></div>
+        <div id="resultPanel" class="result-panel" aria-live="polite"></div>
+        <p id="emailStatus" class="email-status" aria-live="polite"></p>
+      </section>
+      <aside class="progress-side"><div class="side-card"><div class="side-title"><div><span class="eyebrow">YOUR PROGRESS</span><h3>Keep going.</h3></div><span class="progress-symbol">↗</span></div><div class="side-progress"><div class="ring" id="progressRing"><div><b id="progressPercent">0%</b><span>done</span></div></div><div class="side-numbers"><span><b id="sideAnswered">0</b> answered</span><span><b>35</b> total</span></div></div><div class="side-divider"></div><p class="map-label">QUESTION MAP <span>tap to jump</span></p><div id="questionMap" class="question-map"></div><div class="chapter-list"><span><i class="chapter-dot dot-1"></i> Chapter 1 <small>Foundations</small></span><span><i class="chapter-dot dot-2"></i> Chapter 2 <small>Internet</small></span><span><i class="chapter-dot dot-3"></i> Chapter 3 <small>Devices</small></span><span><i class="chapter-dot dot-4"></i> Chapter 4 <small>Software</small></span></div></div><div class="side-tip"><span>✦</span><p><b>Learn as you go.</b><br>After submitting, review every missed question and its correct answer.</p></div></aside>
+    </div>
+    <footer><span>STUDYSPACE · DISCOVERING COMPUTERS</span><span>Made for learning <i>✦</i></span></footer>
+  </main>
+  <div id="toast" class="toast" role="status"></div>
+</body>
+</html>
